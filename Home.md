@@ -9,7 +9,7 @@ With Notepad or notepad++, simply open the folder and navigate to data.
 
 You are now ready to start editing
 
-# Preparation phase
+## Preparation phase
 > Files for preparation phase: admin:start, game:countdownend, game:tick, game:start
 
 ### Timer
@@ -37,7 +37,7 @@ The value of the max must match the amount in countdown, or it will cause issues
 
 This entire section has gear options. Remove the # at the start of all the lines, and replace each slot with the item of your choice. The names should be self explanatory, note that hotbar.0 is the first slot while hotbar.8 is the last.
 
-# Player values
+## Player values
 > Files: game:tick, game:countdownend, game:teleportsuccess
 
 There are a few values we can change here. The first one is the proximity detector. By default it is set to 50, you can change this in tick.mcfunction by modifying these values.
